@@ -1,0 +1,19 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime generated bridge files
+server/_jobs/
+server/_previews/
+server/.bridge.pid
+server/bridge.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

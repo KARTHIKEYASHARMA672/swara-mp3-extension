@@ -1,0 +1,9 @@
+{
+    "name":  "com.swaramp3.bridge",
+    "description":  "SwaraMP3 Local Neural TTS \u0026 FFmpeg Bridge",
+    "path":  "L:\\pr 38 (edit)\\swara-mp3-extension\\native_host\\native_host.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://noohiebiflegfffgnajjfdheedlgbldb/"
+                        ]
+}

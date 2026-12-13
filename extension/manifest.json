@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "SwaraMP3 — Telugu & English Transcript to MP3",
+  "version": "1.0.0",
+  "description": "Convert Telugu and English transcripts into crystal-clear MP3 audio with male and female studio voices.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArKIGsv7ZHMR0epSdnfGYjKRpqZw9FkzszVV2aN5RlwK/yxn3VuOZPnnT8uPjHxWJXcviRKg/936nuOrxNoX9uUpi4XC8UL3TKsor3xMQOKBuqYEAuOW1wvCEWXsVlVfH8DlPvaCXAuLOwLg5oQigBG/GEz/mso+RTp44n0xdlR+AwisNYrXgLwNQJnUVnsWkyGHx/tR7HJPELHycpStMo84dr3WmZiFwGuXIJcQ42zrLtGc4A/729dhqFsQRzsoRERmVy4mtfRrcdXSbBH6NoAqheXkDEKFGUKSPV7V/zhmMWSns6oQ4XLdUYC6s13VbmPJK98JwhJ66yMBb6RGy1wIDAQAB",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SwaraMP3 Voice Studio",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "studio.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "downloads",
+    "storage",
+    "sidePanel",
+    "nativeMessaging",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:18765/*",
+    "http://localhost:18765/*"
+  ]
+}
